@@ -294,3 +294,14 @@ and operational hardening.
 
 The authors make no claims of completeness, security guarantees, or fitness
 for any specific purpose.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. OVERVIEW`
+2. `2. TECHNICAL SPECIFICATION`
+3. `3. COMPLETE PROJECT PACKAGE`
+4. `4. TECHNICAL WHITEPAPER`
+
+*Companion images: `4991C13F-1635-4D43-89B2-127A289B73A3.png`, `B31A60AB-6265-4F65-AE96-BE7325AB04F6.png`.*
